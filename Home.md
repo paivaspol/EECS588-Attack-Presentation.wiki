@@ -45,4 +45,4 @@ Within the same text box, inject the following:
 
 ### Scenario
 
-We have a profile for Alex Halderman. This profile contains the virus. We ask people to view/follow/do something with the profile. This action will contain
+We have a profile for Alex Halderman. This profile contains the virus. We ask people to view/follow/do something with the profile. This action will contain 
