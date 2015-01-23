@@ -4,6 +4,7 @@ Welcome to the EECS588-Attack-Presentation wiki!
 
 * SQL injection
 * XSS
+
 * CSRF
 
 # Demo Design
@@ -25,19 +26,15 @@ Use `PreparedStatement` in the back-end.
 
 ### Scenario
 
-Within the same text box, inject the following:
-
-```
-<script>
-    alert('GG');
-</script>
-```
+Include the script that invokes Follow and Unfollow.
 
 ### Prevention
 
 ## CSRF
 
 ### Scenarios
+
+Include script that changes the profile picture and the display name which requires authentication.
 
 ### Prevention
 
